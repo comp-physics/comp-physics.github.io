@@ -1,3 +1,6 @@
+- date: December 8, 2026
+  headline: "New <a href='https://arxiv.org/abs/2612.10012' target='_blank' rel='noopener noreferrer'>preprint</a> on streaming PDE solvers from near-node flash on El Capitan-class systems, running problems far larger than GPU memory at close to in-core speed."
+
 - date: December 4, 2026
   headline: "Postdoc Dr. Tianyi Chu's <a href='https://arxiv.org/abs/2607.28932' target='_blank' rel='noopener noreferrer'>paper</a> on coupled Rayleigh-Taylor and Faraday instabilities in vibrated cylinders is in press at the <i>Journal of Fluid Mechanics</i>."
 

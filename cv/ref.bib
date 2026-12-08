@@ -1,3 +1,14 @@
+@unpublished{Bryngelson26e,
+Author = {S. H. Bryngelson},
+Title = {Beyond {GPU} memory at in-core speed: {S}treaming {PDE} solvers from near-node flash},
+note = {arXiv:2612.10012},
+file = {bryngelson-arxiv-26.pdf},
+arxiv = {arXiv.2612.10012},
+year = {2026},
+doi = {10.48550/arXiv.2612.10012},
+abstract = {Large time-advanced PDE simulations on GPU devices are often limited by the device memory. On El Capitan-class systems, each CPU-GPU device (APU) has a unified HBM pool. Critically, each 16-node chassis shares a near-node flash device, called a Rabbit, with about 4 times more memory of the nodes it serves. We present a streaming approach that keeps the solver state on the near-node flash and demonstrate it on the compressible Euler and acoustic wave equations. Temporal blocking with skewed tiles advances each block several time steps for each flash read. The temporal blocking factor needed to hide the I/O follows from a balance of compute rate and flash bandwidth. Compressed storage uses 8 bits per value, allocated on the GPU by rate and distortion. Results show that a compressible fluid flow solver on a 4-way MI300A node holds 21.8 times its in-core capacity while executing at 96\% of in-core speed in fp32, and 100 times at 94\% when the state is compressed. From 1 to 256 nodes, the compressible flow solver with compressed storage executes at 82-89\% of in-core speed. A second solver, simulating the acoustic wave equation, demonstrates flexibility of the approach and executes at about 90\% of in-core speed. A cost model, built from instrumented devices, is predictive; the time of a tile sweep for both equations matches to within 11\%.},
+}
+
 @report{Bryngelson26,
 Author = {S. H. Bryngelson},
 Title = {{A}pple {N}eural {E}ngine: {A}rchitecture, {P}rogramming, and {P}erformance},
