@@ -1,3 +1,15 @@
+@article{Bryngelson26f,
+Author = {S. H. Bryngelson},
+Title = {Turning compact finite differences into tensor-core matrix products},
+file = {bryngelson-IJHPCA-26.pdf},
+journal = {International Journal of High Performance Computing Applications},
+note = {In press},
+arxiv = {arXiv.2612.30131},
+year = {2026},
+doi = {10.48550/arXiv.2612.30131},
+abstract = {High-order compact finite-difference schemes require implicit banded-line solves. We replace each constant-in-time line solve by a tensor-core GEMM with the precomputed inverse of the banded operator. The same GEMM handles tridiagonal and pentadiagonal schemes, non-periodic boundaries and stretched grids. The GEMM does more arithmetic than a Thomas solve but moves less data: hardware counters show Thomas solves moving 19 to 25 bytes per grid point in FP16, versus 4 to 5.3 for the GEMM and a compulsory 4. A Thomas solver moving only this compulsory traffic at full bandwidth would be faster above 370 to 580 points per direction. In IEEE FP32 the GEMM is slower than a tuned Thomas solver; in FP16 at 1024 points per direction, isolated solves run up to 12 times faster than published GPU baselines and 4 to 5 times faster than vendor tridiagonal solvers on H200 and MI350X. For a compressible Navier-Stokes right-hand side on this grid, FP16 GEMMs with FP32 state are 8 to 15 times faster than a Thomas-based code on H200 and B200, and the H200 solves alone are 5.5 times faster. With an FP32 Pad\'e solution filter after every Runge-Kutta stage, TF32 and FP16 GEMMs with FP32 state stay within 0.07\% of FP32 in kinetic energy and 0.11\% in dissipation for the Taylor-Green vortex from Mach 0.1 to 1.25, whereas FP16 state diverges. Including the filter, an FP16 time step on H200 is 2.4 times faster than a Thomas step at 512 points per direction and 1.7 times at 1024.},
+}
+
 @unpublished{Bryngelson26e,
 Author = {S. H. Bryngelson},
 Title = {Beyond {GPU} memory at in-core speed: {S}treaming {PDE} solvers from near-node flash},
