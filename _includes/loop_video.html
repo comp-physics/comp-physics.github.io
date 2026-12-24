@@ -1,0 +1,10 @@
+{%- comment -%}
+Silent looping video served from /videos/. Needs videos/<name>.mp4 and a
+first-frame poster videos/<name>.jpg.
+Usage: {% include loop_video.html name="booster-ignition" w=1280 h=720 label="What it shows" %}
+Playback control lives in footer.html.
+{%- endcomment -%}
+<div class="loop-video" markdown="0" style="aspect-ratio: {{ include.w }} / {{ include.h }};">
+<video autoplay muted loop playsinline disablepictureinpicture preload="metadata" width="{{ include.w }}" height="{{ include.h }}" poster="{{ site.baseurl }}/videos/{{ include.name }}.jpg" aria-label="{{ include.label }}"><source src="{{ site.baseurl }}/videos/{{ include.name }}.mp4" type="video/mp4"></video>
+<button type="button" class="loop-video-toggle" aria-label="Pause video" hidden></button>
+</div>

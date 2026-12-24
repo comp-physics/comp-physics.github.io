@@ -102,9 +102,7 @@ It simulates <b>compressible multiphase flows</b> at <b>exascale</b> (tens of th
 </div>
 
 <div style="margin-top: 20px; text-align: center;">
-<div style="position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; max-width: 100%; border-radius: 8px;">
-<iframe src="https://www.youtube.com/embed/NSn3OVF8N4I?autoplay=1&mute=1&loop=1&playlist=NSn3OVF8N4I&rel=0" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0;" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen title="MFC: Mach 12 Starship Super Heavy simulation"></iframe>
-</div>
+{% include loop_video.html name="booster-ignition" w=1280 h=720 label="Exhaust jets starting from the 33 engines of a Super Heavy booster" %}
 <p style="margin-top: 8px; font-size: 0.9em; color: #999;">Mach 12 Starship Super Heavy booster simulation &mdash; <a href="https://www.youtube.com/@MFCode" target="_blank" rel="noopener noreferrer">more videos on YouTube</a></p>
 </div>
 

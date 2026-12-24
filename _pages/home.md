@@ -56,11 +56,8 @@ In August 2025 we ran the <a href='https://arxiv.org/abs/2505.07392' target='_bl
 <div class="jumbotron">
 <h2>Examples of our work</h2>
 
-<div style="padding:2px;background:#000;border-radius:8px;width:75%;height:100%;margin:0 auto;overflow:hidden; text-align: center; justify-content:center">
-<iframe src="https://player.vimeo.com/video/1108222522?autoplay=1&loop=1&autopause=0&muted=1&quality=720p&background=1" width="100%" height="270" frameborder="0" allow="autoplay" title="Multiphase flow simulation video"></iframe>
-</div>
-<br/>
-<b>Exascale multiphase flow</b>: Scale-resolving simulation of a multi-rocket-booster configuration via <a href="https://mflowcode.github.io/" target="_blank" rel="noopener noreferrer">MFC</a> and information geometric regularization (IGR), developed with Florian Schäfer. Record-setting at <a href="https://arxiv.org/abs/2505.07392" target="_blank" rel="noopener noreferrer">1 quadrillion DOFs (200T grid points)</a> on <a href="https://www.olcf.ornl.gov/frontier/" target="_blank" rel="noopener noreferrer">OLCF Frontier</a> (viz. via Ph.D. student Ben Wilfong).
+{% include loop_video.html name="booster-plume-vortices" w=1280 h=720 label="Camera flying in on the exhaust plumes of a 33-engine rocket booster, with vortices in blue and red" %}
+<b>Exascale multiphase flow</b>: Scale-resolving simulation of a 33-engine rocket booster via <a href="https://mflowcode.github.io/" target="_blank" rel="noopener noreferrer">MFC</a> and information geometric regularization (IGR), developed with Florian Schäfer. Record-setting at <a href="https://arxiv.org/abs/2505.07392" target="_blank" rel="noopener noreferrer">1 quadrillion DOFs (200T grid points)</a> on <a href="https://www.olcf.ornl.gov/frontier/" target="_blank" rel="noopener noreferrer">OLCF Frontier</a> (viz. via the CSCS and NVIDIA visualization teams).
 
 <div class="callout-box">
 <strong>Interested in using MFC?</strong><br/>
@@ -86,10 +83,7 @@ Visit the <a href="https://mflowcode.github.io/" target="_blank" rel="noopener n
 
 Many of the techniques used in our record-setting rocket simulations are available in MFC, so external users can reproduce similar workflows on their own clusters.
 
-<div style="padding:2px;background:#000;border-radius:8px;width:60%;height:100%;margin:0 auto;overflow:hidden; text-align: center; justify-content: center">
-<iframe src="https://player.vimeo.com/video/987402712?autoplay=1&loop=1&autopause=0&muted=1&quality=720p&background=1" frameborder="0" width="100%" height="250" allow="autoplay" title="Blood cell simulation video"></iframe>
-</div>
-<br/>
+{% include loop_video.html name="blood-microaneurysm" w=1280 h=566 label="Red blood cells flowing through a vessel with a microaneurysm" %}
 <b>Cell-scale flow in microfluidics</b>: High-fidelity spectral boundary integral simulation of blood cells transitioning to chaos. We developed stochastic models enabling microfluidic device design and improved treatment outcomes. Above: a microaneurysm (viz. via student Suzan Manasreh).
 </div>
 
