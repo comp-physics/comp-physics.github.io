@@ -8,10 +8,12 @@ themes:
       - "Information-geometric regularization for shock handling at scale"
       - "XPU offload + metaprogramming, CI, and robust I/O"
       - "Frontier/El Capitan/Alps full-system weak/strong scaling"
-    papers: [Wilfong25, Wilfong26, Radhakrishnan26, Radhakrishnan24, Bryngelson21]
+      - "Production-solver regression tests that find and localize GPU offload compiler defects"
+    papers: [Wilfong25, Wilfong26, Bryngelson26g, Wilfong25b, Radhakrishnan26, Wilfong24, Radhakrishnan24, Bryngelson21]
     links:
       - {text: "MFC", url: "https://github.com/mflowcode"}
       - {text: "pyrometheus", url: "https://github.com/pyrometheus/pyrometheus"}
+      - {text: "OffTarget", url: "https://offtarget.sh"}
 
   - title: "Regularizing the flow equations"
     thumb: "/images/research/igr-regularization.svg"
@@ -25,6 +27,17 @@ themes:
     links:
       - {text: "figr", url: "https://github.com/sbryngelson/figr"}
       - {text: "MFC", url: "https://github.com/mflowcode/mfc"}
+
+  - title: "Numerics for emerging hardware"
+    thumb: "/images/research/emerging-hardware.svg"
+    alt: "Banded matrix mapped by its inverse onto a dense grid of tensor-core tiles"
+    summary: "Classical numerics recast for what new hardware does well: tensor-core matrix products, low and mixed precision, and near-node flash."
+    bullets:
+      - "Compact finite differences as tensor-core matrix products, with FP16 GEMMs and FP32 state"
+      - "Streaming PDE solvers from near-node flash at close to in-core speed"
+    papers: [Bryngelson26f, Bryngelson26e]
+    links:
+      - {text: "tensor-core-finite-diff", url: "https://github.com/sbryngelson/tensor-core-finite-diff"}
 
   - title: "Quantum algorithms for PDEs"
     thumb: "/images/research/quantum-pdes.svg"
@@ -65,13 +78,13 @@ themes:
       - "Seven-equation diffused-interface methods for resolved multiphase"
       - "Quadrature-based moment methods for polydisperse bubble populations"
       - "Symbolic, differentiable combustion kinetics on XPUs"
-    papers: [Vaca26, Cisneros25, Bryngelson25, Bryngelson23, Bryngelson21, Panchal23, Charalampopoulos21, Bryngelson20]
+    papers: [Radhakrishnan26b, Bryngelson26c, Vaca26, Cisneros25, Bryngelson25, Bryngelson23, Firouznia23, Bryngelson21, Panchal23, Charalampopoulos21, Bryngelson20]
     links:
       - {text: "MFC", url: "https://github.com/mflowcode"}
       - {text: "pyrometheus", url: "https://github.com/pyrometheus/pyrometheus"}
       - {text: "QBMMlib", url: "https://github.com/comp-physics/PyQBMMlib"}
 
-  - title: "Rheometry by Bayesian Design"
+  - title: "Rheometry by Bayesian design"
     thumb: "/images/research/cavitation-rheometry-oed.svg"
     alt: "Bubble collapse sequence feeding a posterior distribution over soft-tissue parameters"
     summary: "Near-real-time soft-material characterization via bubble-collapse estimators, paired with affordable Bayesian optimal experimental design for LIC setups."
@@ -100,7 +113,17 @@ themes:
     links:
       - {text: "MFC", url: "https://github.com/mflowcode"}
 
-  - title: "Reverse-engineering the Apple Neural Engine"
+  - title: "High-amplitude acoustics"
+    thumb: "/images/research/high-amplitude-acoustics.svg"
+    alt: "Sound waves passing through a narrow slit and shedding vortices on the far side"
+    summary: "Simulation and measurement of high-amplitude sound in leaks, slits, and resonators, where nonlinear losses turn acoustic energy into vorticity, with applications to hearing protection and acoustic liners."
+    bullets:
+      - "Sound transmission through leakages of ill-fitting earplugs"
+      - "Energy dissipation mechanisms in acoustically driven slits"
+      - "Sharply bent quarter-wave resonators at high sound levels"
+    papers: [Yu26, Yu26b, Goldstein26]
+
+  - title: "Neural processors"
     thumb: "/images/research/apple-neural-engine.svg"
     alt: "Systolic-array chip beside a roofline performance curve"
     summary: "Apple's neural accelerator is reachable in production only through CoreML, which can silently skip it. We reverse-engineer the engine from direct measurement and analysis of its runtime, compiler, driver, and firmware, and build tools that run on it directly."
@@ -109,7 +132,7 @@ themes:
       - "Compiler, program format, weight compression, driver, and firmware"
       - "ANEForge: a Python package that runs arbitrary computation on the ANE"
       - "Measured across Apple chips from A11 to A18 and M1 to M5"
-    papers: [Bryngelson26, Bryngelson26b]
+    papers: [Bryngelson26, Bryngelson26b, Bryngelson26d]
     links:
       - {text: "aneforge.com", url: "https://aneforge.com"}
       - {text: "ANEForge", url: "https://github.com/sbryngelson/ANEForge"}

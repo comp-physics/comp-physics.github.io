@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 140">
+  <rect width="400" height="140" fill="#1c1e1f"/>
+  <g stroke="#2b2e2f" stroke-width="0.5">
+    <line x1="0" y1="28" x2="400" y2="28"/>
+    <line x1="0" y1="56" x2="400" y2="56"/>
+    <line x1="0" y1="84" x2="400" y2="84"/>
+    <line x1="0" y1="112" x2="400" y2="112"/>
+    <line x1="80" y1="0" x2="80" y2="140"/>
+    <line x1="160" y1="0" x2="160" y2="140"/>
+    <line x1="240" y1="0" x2="240" y2="140"/>
+    <line x1="320" y1="0" x2="320" y2="140"/>
+  </g>
+  <g fill="none" stroke="#6a8ea8" stroke-linecap="round">
+    <path d="M 40 15 Q 52 70 40 125" stroke-width="2.4"/>
+    <path d="M 78 15 Q 90 70 78 125" stroke-width="2.4" opacity="0.8"/>
+    <path d="M 116 15 Q 128 70 116 125" stroke-width="2.4" opacity="0.6"/>
+  </g>
+  <g fill="#8a847e">
+    <rect x="170" y="0" width="16" height="62"/>
+    <rect x="170" y="78" width="16" height="62"/>
+  </g>
+  <path d="M 186 70 L 300 70" stroke="#6a8ea8" stroke-width="1.4" stroke-dasharray="4 5" fill="none" opacity="0.6"/>
+  <g fill="none" stroke="#d98a45" stroke-width="2.2" stroke-linecap="round">
+    <path d="M 205 60 c -6 -10 8 -18 14 -10 c 6 8 -4 16 -10 10"/>
+    <path d="M 205 80 c -6 10 8 18 14 10 c 6 -8 -4 -16 -10 -10"/>
+    <path d="M 250 52 c -7 -12 10 -21 17 -12 c 7 10 -5 19 -12 12" opacity="0.8"/>
+    <path d="M 250 88 c -7 12 10 21 17 12 c 7 -10 -5 -19 -12 -12" opacity="0.8"/>
+    <path d="M 305 46 c -8 -13 11 -24 19 -13 c 8 11 -6 21 -13 13" opacity="0.6"/>
+    <path d="M 305 94 c -8 13 11 24 19 13 c 8 -11 -6 -21 -13 -13" opacity="0.6"/>
+  </g>
+</svg>
