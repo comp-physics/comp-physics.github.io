@@ -68,36 +68,17 @@ document.querySelectorAll('h2.bibliography').forEach(function(h2) {
 })();
 
 // ── Looping videos ─────────────────────────────────────────────────────────
-// Play only while on screen. Visitors who ask for reduced motion get the
-// poster and can press play.
-document.querySelectorAll('.loop-video').forEach(function(box) {
-  var video = box.querySelector('video');
-  var btn = box.querySelector('.loop-video-toggle');
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var stopped = reduce;   // the visitor's choice, kept while scrolling
-  function show() {
-    btn.classList.toggle('is-paused', video.paused);
-    btn.setAttribute('aria-label', video.paused ? 'Play video' : 'Pause video');
-  }
+// Always autoplay; stop only while scrolled out of view.
+document.querySelectorAll('.loop-video video').forEach(function(video) {
+  video.muted = true;
   function play() {
     var p = video.play();
-    if (p) p.catch(show);  // e.g. blocked in iOS low power mode
+    if (p) p.catch(function() {});
   }
-  if (reduce) { video.autoplay = false; video.pause(); }
-  btn.hidden = false;
-  btn.addEventListener('click', function() {
-    stopped = !video.paused;
-    if (stopped) video.pause(); else play();
-  });
-  video.addEventListener('play', show);
-  video.addEventListener('pause', show);
-  show();
-  if ('IntersectionObserver' in window) {
-    new IntersectionObserver(function(entries) {
-      var visible = entries[entries.length - 1].isIntersecting;
-      if (!visible) video.pause(); else if (!stopped) play();
-    }).observe(box);
-  }
+  if (!('IntersectionObserver' in window)) { play(); return; }
+  new IntersectionObserver(function(entries) {
+    if (entries[entries.length - 1].isIntersecting) play(); else video.pause();
+  }).observe(video);
 });
 
 // ── Copy a publication's BibTeX from its panel ─────────────────────────────
