@@ -107,7 +107,25 @@ It simulates <b>compressible multiphase flows</b> at <b>exascale</b> (tens of th
 </div>
 
 <h4 style="margin-top: 25px;">Simulation gallery</h4>
-<p>See featured simulations on the <a href="https://mflowcode.github.io/#simulations" target="_blank" rel="noopener noreferrer">MFC website</a>.</p>
+<div class="video-grid" markdown="0">
+<figure>
+{% include loop_video.html name="carbon-shell" w=960 h=540 lazy=true label="Cutaway of a hemispherical blast pushing out a shell of burning particles" %}
+<figcaption><b>Exploding particle shell.</b> 76,233 burning carbon particles on 23 billion grid cells, run on OLCF Frontier.</figcaption>
+</figure>
+<figure>
+{% include loop_video.html name="shock-free-bodies" w=960 h=540 lazy=true label="A shock wave tumbling a cloud of metallic bodies, with colored vortices" %}
+<figcaption><b>Shock through 60 free bodies.</b> A Mach 2.5 shock scatters a cloud of freely moving solids (information geometric regularization solver).</figcaption>
+</figure>
+<figure>
+{% include loop_video.html name="seagull-flapping" w=960 h=540 lazy=true label="A flapping wing pair shedding vortices, with a lift trace" %}
+<figcaption><b>Seagull in flapping flight.</b> The vortex wake of a gull-shaped wing pair, on 519 million grid cells.</figcaption>
+</figure>
+<figure>
+{% include loop_video.html name="round-jet" w=960 h=540 lazy=true label="A vortex ring leaving a nozzle and breaking down into turbulence" %}
+<figcaption><b>Turbulent round jet.</b> A Mach 0.9 jet rolls up a starting ring, then breaks down to turbulence.</figcaption>
+</figure>
+</div>
+<p>See more simulations on the <a href="https://mflowcode.github.io/#simulations" target="_blank" rel="noopener noreferrer">MFC website</a>.</p>
 
 <h4 style="margin-top: 25px;">Contributors</h4>
 <div id="mfc-contributors" style="display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px;">
